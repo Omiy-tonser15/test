@@ -1,0 +1,200 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #f4f6f9;
+    color: #2C3E50;
+}
+
+/* Header */
+header {
+    background: #1F3B4D;
+    color: white;
+    padding: 15px 20px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+nav a:hover {
+    color: #F39C12;
+}
+
+/* Layout */
+.main-container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    background: white;
+    padding: 20px;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+}
+
+.sidebar h3, .sidebar h4 {
+    margin-top: 0;
+    color: #1F3B4D;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.legend-color {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    border-radius: 4px;
+}
+
+.monument { background: red; }
+.museum { background: blue; }
+.road { background: orange; }
+.boundary { background: green; }
+
+.sidebar label {
+    display: block;
+    margin: 8px 0;
+    cursor: pointer;
+}
+
+/* Map */
+#map {
+    flex: 1;
+    height: calc(100vh - 120px);
+}
+
+/* Footer */
+footer {
+    background: #1F3B4D;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* CONTACT PAGE */
+/* ---------------------------
+   CONTACT PAGE MODERN STYLE
+---------------------------- */
+
+.contact-section {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f6f9; /* same as main page */
+    padding: 40px 15px;
+}
+
+.contact-card {
+    background: #f4f6f9; /* integrated with page background */
+    border: 1px solid #ddd; /* subtle border to stand out */
+    width: 100%;
+    max-width: 420px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-header i {
+    font-size: 38px;
+    color: #F39C12;
+    margin-bottom: 8px;
+}
+
+.contact-header h2 {
+    margin: 5px 0;
+    color: #1F3B4D;
+}
+
+.contact-header p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* FORM STYLING */
+.contact-form .form-group {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.contact-form .form-group i {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    color: #1F3B4D;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px 10px 36px; /* space for icon */
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    height: 80px;
+    resize: none;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    background: #F39C12;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button i {
+    margin-right: 6px;
+}
+
+.contact-form button:hover {
+    background: #e67e22;
+    transform: translateY(-2px);
+}
+
+/* CONTACT INFO */
+.contact-info {
+    text-align: center;
+    color: #1F3B4D;
+    font-size: 14px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+.contact-info i {
+    margin-right: 6px;
+}
+
+

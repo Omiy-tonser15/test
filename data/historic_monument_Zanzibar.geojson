@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "historic_monument_Zanzibar",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "full_id": "n1962430262", "osm_id": "1962430262", "osm_type": "node", "historic": "monument", "name:es": null, "name": "Portuguese Arch" }, "geometry": { "type": "Point", "coordinates": [ 39.188509, -6.1653505 ] } },
+{ "type": "Feature", "properties": { "full_id": "n3611128544", "osm_id": "3611128544", "osm_type": "node", "historic": "monument", "name:es": null, "name": "Karume Monument" }, "geometry": { "type": "Point", "coordinates": [ 39.1935616, -6.1641453 ] } },
+{ "type": "Feature", "properties": { "full_id": "n9799021717", "osm_id": "9799021717", "osm_type": "node", "historic": "monument", "name:es": "puerta india", "name": null }, "geometry": { "type": "Point", "coordinates": [ 39.1901017, -6.1633303 ] } }
+]
+}
